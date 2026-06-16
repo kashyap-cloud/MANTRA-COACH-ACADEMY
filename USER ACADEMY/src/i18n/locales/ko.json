@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "먹다",
+    "bookmarked": "즐겨찾기에 추가됨",
+    "recently_viewed": "최근 본 항목",
+    "search": "콘텐츠 검색...",
+    "newest": "최신",
+    "no_results": "콘텐츠를 찾을 수 없습니다.",
+    "load_more": "더 보기",
+    "back": "아카데미로 돌아가기",
+    "loading": "콘텐츠를 불러오는 중...",
+    "featured": "추천 상품",
+    "reset": "모두 초기화",
+    "error_load": "콘텐츠를 불러오는 데 실패했습니다. 나중에 다시 시도해 주세요.",
+    "something_wrong": "뭔가 잘못됐어요.",
+    "category": "범주",
+    "focus_areas": "중점 분야"
+  },
+  "content": {
+    "type": "콘텐츠 유형",
+    "video": "동영상",
+    "audio": "오디오",
+    "reading": "독서",
+    "exercise": "운동",
+    "image": "영상",
+    "by": "에 의해"
+  },
+  "categories": {
+    "balance": "균형",
+    "communication": "의사소통",
+    "empowerment": "권한 부여",
+    "performance": "성능",
+    "presence": "있음",
+    "purpose": "목적",
+    "uncategorized": "분류되지 않음"
+  },
+  "focus_areas": {
+    "appreciation": "감사",
+    "authenticity": "확실성",
+    "centeredness": "중심성",
+    "collaboration": "협동",
+    "conflict_management": "갈등 관리",
+    "delegation": "대표단",
+    "emotional_intelligence": "감성 지능",
+    "emotional_regulation": "감정 조절",
+    "feedback": "피드백",
+    "goal_setting": "목표 설정",
+    "growth_mindset": "성장형 사고방식",
+    "mindfulness": "마음챙김",
+    "motivation": "동기 부여",
+    "problem_solving": "문제 해결",
+    "resilience": "회복력",
+    "time_management": "시간 관리",
+    "values": "값",
+    "vision": "비전"
+  }
+}

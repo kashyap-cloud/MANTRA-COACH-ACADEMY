@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "Просматривать",
+    "bookmarked": "Добавлено в закладки",
+    "recently_viewed": "Недавно просмотренные",
+    "search": "Поиск контента...",
+    "newest": "Новейшие",
+    "no_results": "Содержимое не найдено.",
+    "load_more": "Загрузить ещё",
+    "back": "Вернуться в Академию",
+    "loading": "Загрузка содержимого...",
+    "featured": "РЕКОМЕНДУЕМЫЙ",
+    "reset": "Сбросить все",
+    "error_load": "Не удалось загрузить контент. Пожалуйста, попробуйте позже.",
+    "something_wrong": "Что-то пошло не так.",
+    "category": "Категория",
+    "focus_areas": "Приоритетные направления"
+  },
+  "content": {
+    "type": "Тип контента",
+    "video": "Видео",
+    "audio": "Аудио",
+    "reading": "Чтение",
+    "exercise": "Упражнение",
+    "image": "Изображение",
+    "by": "К"
+  },
+  "categories": {
+    "balance": "Баланс",
+    "communication": "Коммуникация",
+    "empowerment": "Расширение прав и возможностей",
+    "performance": "Производительность",
+    "presence": "Присутствие",
+    "purpose": "Цель",
+    "uncategorized": "Без категории"
+  },
+  "focus_areas": {
+    "appreciation": "Признательность",
+    "authenticity": "Подлинность",
+    "centeredness": "Центрированность",
+    "collaboration": "Сотрудничество",
+    "conflict_management": "Управление конфликтами",
+    "delegation": "Делегация",
+    "emotional_intelligence": "Эмоциональный интеллект",
+    "emotional_regulation": "Регулирование эмоций",
+    "feedback": "Обратная связь",
+    "goal_setting": "Постановка целей",
+    "growth_mindset": "Мышление роста",
+    "mindfulness": "Осознанность",
+    "motivation": "Мотивация",
+    "problem_solving": "Решение проблем",
+    "resilience": "Устойчивость",
+    "time_management": "Управление временем",
+    "values": "Ценности",
+    "vision": "Зрение"
+  }
+}

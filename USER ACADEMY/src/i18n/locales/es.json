@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "Navegar",
+    "bookmarked": "Marcado como favorito",
+    "recently_viewed": "Vistos recientemente",
+    "search": "Buscar contenido...",
+    "newest": "El más nuevo",
+    "no_results": "No se encontró contenido.",
+    "load_more": "Cargar más",
+    "back": "De regreso a la Academia",
+    "loading": "Cargando contenido...",
+    "featured": "PRESENTADO",
+    "reset": "Restablecer todo",
+    "error_load": "No se pudo cargar el contenido. Inténtalo de nuevo más tarde.",
+    "something_wrong": "Algo salió mal.",
+    "category": "Categoría",
+    "focus_areas": "Áreas de enfoque"
+  },
+  "content": {
+    "type": "Tipo de contenido",
+    "video": "Video",
+    "audio": "Audio",
+    "reading": "Lectura",
+    "exercise": "Ejercicio",
+    "image": "Imagen",
+    "by": "Por"
+  },
+  "categories": {
+    "balance": "Balance",
+    "communication": "Comunicación",
+    "empowerment": "Empoderamiento",
+    "performance": "Actuación",
+    "presence": "Presencia",
+    "purpose": "Objetivo",
+    "uncategorized": "Sin categorizar"
+  },
+  "focus_areas": {
+    "appreciation": "Apreciación",
+    "authenticity": "Autenticidad",
+    "centeredness": "Centramiento",
+    "collaboration": "Colaboración",
+    "conflict_management": "Gestión de conflictos",
+    "delegation": "Delegación",
+    "emotional_intelligence": "Inteligencia emocional",
+    "emotional_regulation": "Regulación emocional",
+    "feedback": "Comentario",
+    "goal_setting": "Establecimiento de metas",
+    "growth_mindset": "Mentalidad de crecimiento",
+    "mindfulness": "Consciencia",
+    "motivation": "Motivación",
+    "problem_solving": "Resolución de problemas",
+    "resilience": "Resiliencia",
+    "time_management": "Gestión del tiempo",
+    "values": "Valores",
+    "vision": "Visión"
+  }
+}

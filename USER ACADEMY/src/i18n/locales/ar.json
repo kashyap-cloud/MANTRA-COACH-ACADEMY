@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "تصفح",
+    "bookmarked": "تمت إضافته إلى المفضلة",
+    "recently_viewed": "تمت مشاهدته مؤخراً",
+    "search": "ابحث عن المحتوى...",
+    "newest": "الأحدث",
+    "no_results": "لم يتم العثور على أي محتوى.",
+    "load_more": "عرض المزيد",
+    "back": "العودة إلى الأكاديمية",
+    "loading": "جارٍ تحميل المحتوى...",
+    "featured": "مميز",
+    "reset": "إعادة ضبط الكل",
+    "error_load": "تعذر تحميل المحتوى. يرجى المحاولة مرة أخرى لاحقاً.",
+    "something_wrong": "حدث خطأ ما.",
+    "category": "فئة",
+    "focus_areas": "مجالات التركيز"
+  },
+  "content": {
+    "type": "نوع المحتوى",
+    "video": "فيديو",
+    "audio": "صوتي",
+    "reading": "قراءة",
+    "exercise": "يمارس",
+    "image": "صورة",
+    "by": "بواسطة"
+  },
+  "categories": {
+    "balance": "توازن",
+    "communication": "تواصل",
+    "empowerment": "التمكين",
+    "performance": "أداء",
+    "presence": "حضور",
+    "purpose": "غاية",
+    "uncategorized": "غير مصنف"
+  },
+  "focus_areas": {
+    "appreciation": "تقدير",
+    "authenticity": "أصالة",
+    "centeredness": "التمركز",
+    "collaboration": "تعاون",
+    "conflict_management": "إدارة النزاعات",
+    "delegation": "وفد",
+    "emotional_intelligence": "الذكاء العاطفي",
+    "emotional_regulation": "التنظيم العاطفي",
+    "feedback": "تعليق",
+    "goal_setting": "تحديد الأهداف",
+    "growth_mindset": "عقلية النمو",
+    "mindfulness": "اليقظة الذهنية",
+    "motivation": "تحفيز",
+    "problem_solving": "حل المشكلات",
+    "resilience": "صمود",
+    "time_management": "إدارة الوقت",
+    "values": "قيم",
+    "vision": "رؤية"
+  }
+}

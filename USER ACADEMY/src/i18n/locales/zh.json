@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "浏览",
+    "bookmarked": "已收藏",
+    "recently_viewed": "最近浏览过",
+    "search": "搜索内容……",
+    "newest": "最新",
+    "no_results": "未找到内容。",
+    "load_more": "加载更多",
+    "back": "返回学院",
+    "loading": "正在加载内容……",
+    "featured": "特色",
+    "reset": "全部重置",
+    "error_load": "内容加载失败，请稍后再试。",
+    "something_wrong": "出问题了。",
+    "category": "类别",
+    "focus_areas": "重点领域"
+  },
+  "content": {
+    "type": "内容类型",
+    "video": "视频",
+    "audio": "声音的",
+    "reading": "阅读",
+    "exercise": "锻炼",
+    "image": "图像",
+    "by": "经过"
+  },
+  "categories": {
+    "balance": "平衡",
+    "communication": "沟通",
+    "empowerment": "赋权",
+    "performance": "表现",
+    "presence": "在场",
+    "purpose": "目的",
+    "uncategorized": "未分类"
+  },
+  "focus_areas": {
+    "appreciation": "欣赏",
+    "authenticity": "真实性",
+    "centeredness": "中心性",
+    "collaboration": "合作",
+    "conflict_management": "冲突管理",
+    "delegation": "代表团",
+    "emotional_intelligence": "情商",
+    "emotional_regulation": "情绪调节",
+    "feedback": "反馈",
+    "goal_setting": "目标设定",
+    "growth_mindset": "成长型思维",
+    "mindfulness": "正念",
+    "motivation": "动机",
+    "problem_solving": "问题解决",
+    "resilience": "弹力",
+    "time_management": "时间管理",
+    "values": "价值观",
+    "vision": "想象"
+  }
+}

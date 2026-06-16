@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "ब्राउज़",
+    "bookmarked": "बुकमार्क",
+    "recently_viewed": "हाल में देखा गया",
+    "search": "सामग्री खोजें...",
+    "newest": "नवीनतम",
+    "no_results": "कोई सामग्री नहीं मिली।",
+    "load_more": "और लोड करें",
+    "back": "अकादमी में वापस",
+    "loading": "सामग्री लोड हो रही है...",
+    "featured": "प्रदर्शित",
+    "reset": "सभी को पुनः तैयार करना",
+    "error_load": "सामग्री लोड करने में विफल। कृपया बाद में पुनः प्रयास करें।",
+    "something_wrong": "कुछ गलत हो गया।",
+    "category": "वर्ग",
+    "focus_areas": "फोकस क्षेत्र"
+  },
+  "content": {
+    "type": "सामग्री प्रकार",
+    "video": "वीडियो",
+    "audio": "ऑडियो",
+    "reading": "पढ़ना",
+    "exercise": "व्यायाम",
+    "image": "छवि",
+    "by": "द्वारा"
+  },
+  "categories": {
+    "balance": "संतुलन",
+    "communication": "संचार",
+    "empowerment": "अधिकारिता",
+    "performance": "प्रदर्शन",
+    "presence": "उपस्थिति",
+    "purpose": "उद्देश्य",
+    "uncategorized": "अवर्गीकृत"
+  },
+  "focus_areas": {
+    "appreciation": "प्रशंसा",
+    "authenticity": "सत्यता",
+    "centeredness": "centeredness",
+    "collaboration": "सहयोग",
+    "conflict_management": "विवाद प्रबंधन",
+    "delegation": "प्रतिनिधि मंडल",
+    "emotional_intelligence": "भावात्मक बुद्धि",
+    "emotional_regulation": "भावनात्मक विनियमन",
+    "feedback": "प्रतिक्रिया",
+    "goal_setting": "लक्ष्य की स्थापना",
+    "growth_mindset": "विकास मानसिकता",
+    "mindfulness": "सचेतन",
+    "motivation": "प्रेरणा",
+    "problem_solving": "समस्या को सुलझाना",
+    "resilience": "लचीलापन",
+    "time_management": "समय प्रबंधन",
+    "values": "मान",
+    "vision": "दृष्टि"
+  }
+}

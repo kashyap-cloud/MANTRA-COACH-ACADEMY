@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "เรียกดู",
+    "bookmarked": "คั่นหน้าไว้",
+    "recently_viewed": "รายการที่ดูล่าสุด",
+    "search": "ค้นหาเนื้อหา...",
+    "newest": "ใหม่ล่าสุด",
+    "no_results": "ไม่พบเนื้อหา",
+    "load_more": "โหลดเพิ่มเติม",
+    "back": "กลับสู่สถาบันการศึกษา",
+    "loading": "กำลังโหลดเนื้อหา...",
+    "featured": "นำเสนอ",
+    "reset": "รีเซ็ตทั้งหมด",
+    "error_load": "ไม่สามารถโหลดเนื้อหาได้ โปรดลองใหม่อีกครั้งในภายหลัง",
+    "something_wrong": "เกิดข้อผิดพลาดบางอย่างขึ้น",
+    "category": "หมวดหมู่",
+    "focus_areas": "ประเด็นสำคัญ"
+  },
+  "content": {
+    "type": "ประเภทเนื้อหา",
+    "video": "วิดีโอ",
+    "audio": "เสียง",
+    "reading": "การอ่าน",
+    "exercise": "ออกกำลังกาย",
+    "image": "ภาพ",
+    "by": "โดย"
+  },
+  "categories": {
+    "balance": "สมดุล",
+    "communication": "การสื่อสาร",
+    "empowerment": "การเสริมสร้างศักยภาพ",
+    "performance": "ผลงาน",
+    "presence": "การมีอยู่",
+    "purpose": "วัตถุประสงค์",
+    "uncategorized": "ไม่มีหมวดหมู่"
+  },
+  "focus_areas": {
+    "appreciation": "ความชื่นชม",
+    "authenticity": "ความแท้จริง",
+    "centeredness": "ศูนย์กลาง",
+    "collaboration": "การทำงานร่วมกัน",
+    "conflict_management": "การจัดการความขัดแย้ง",
+    "delegation": "คณะผู้แทน",
+    "emotional_intelligence": "ความฉลาดทางอารมณ์",
+    "emotional_regulation": "การควบคุมอารมณ์",
+    "feedback": "ข้อเสนอแนะ",
+    "goal_setting": "การตั้งเป้าหมาย",
+    "growth_mindset": "ความคิดแบบเติบโต",
+    "mindfulness": "สติ",
+    "motivation": "แรงจูงใจ",
+    "problem_solving": "การแก้ปัญหา",
+    "resilience": "ความยืดหยุ่น",
+    "time_management": "การบริหารเวลา",
+    "values": "ค่านิยม",
+    "vision": "วิสัยทัศน์"
+  }
+}

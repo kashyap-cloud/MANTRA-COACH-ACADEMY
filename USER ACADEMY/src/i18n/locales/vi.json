@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "Duyệt",
+    "bookmarked": "Đã đánh dấu",
+    "recently_viewed": "Đã xem gần đây",
+    "search": "Tìm kiếm nội dung...",
+    "newest": "Mới nhất",
+    "no_results": "Không tìm thấy nội dung.",
+    "load_more": "Tải thêm",
+    "back": "Trở lại Học viện",
+    "loading": "Đang tải nội dung...",
+    "featured": "NỔI BẬT",
+    "reset": "Đặt lại tất cả",
+    "error_load": "Không thể tải nội dung. Vui lòng thử lại sau.",
+    "something_wrong": "Đã xảy ra lỗi.",
+    "category": "Loại",
+    "focus_areas": "Các lĩnh vực trọng tâm"
+  },
+  "content": {
+    "type": "Loại nội dung",
+    "video": "Băng hình",
+    "audio": "Âm thanh",
+    "reading": "Đọc",
+    "exercise": "Bài tập",
+    "image": "Hình ảnh",
+    "by": "Qua"
+  },
+  "categories": {
+    "balance": "Sự cân bằng",
+    "communication": "Giao tiếp",
+    "empowerment": "Trao quyền",
+    "performance": "Hiệu suất",
+    "presence": "Sự hiện diện",
+    "purpose": "Mục đích",
+    "uncategorized": "Chưa được phân loại"
+  },
+  "focus_areas": {
+    "appreciation": "Sự trân trọng",
+    "authenticity": "Tính xác thực",
+    "centeredness": "Sự tập trung",
+    "collaboration": "Sự hợp tác",
+    "conflict_management": "Quản lý xung đột",
+    "delegation": "Đoàn đại biểu",
+    "emotional_intelligence": "Trí tuệ cảm xúc",
+    "emotional_regulation": "Điều chỉnh cảm xúc",
+    "feedback": "Nhận xét",
+    "goal_setting": "Thiết lập mục tiêu",
+    "growth_mindset": "Tư duy phát triển",
+    "mindfulness": "Chánh niệm",
+    "motivation": "Động lực",
+    "problem_solving": "Giải quyết vấn đề",
+    "resilience": "Khả năng phục hồi",
+    "time_management": "Quản lý thời gian",
+    "values": "Giá trị",
+    "vision": "Tầm nhìn"
+  }
+}

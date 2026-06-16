@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "Jelajahi",
+    "bookmarked": "Ditandai sebagai favorit",
+    "recently_viewed": "Baru Saja Dilihat",
+    "search": "Cari konten...",
+    "newest": "Terbaru",
+    "no_results": "Tidak ada konten yang ditemukan.",
+    "load_more": "Muat Lebih Banyak",
+    "back": "Kembali ke Akademi",
+    "loading": "Sedang memuat konten...",
+    "featured": "FITUR",
+    "reset": "Atur Ulang Semua",
+    "error_load": "Konten gagal dimuat. Silakan coba lagi nanti.",
+    "something_wrong": "Terjadi kesalahan.",
+    "category": "Kategori",
+    "focus_areas": "Bidang Fokus"
+  },
+  "content": {
+    "type": "Jenis Konten",
+    "video": "Video",
+    "audio": "Audio",
+    "reading": "Membaca",
+    "exercise": "Latihan",
+    "image": "Gambar",
+    "by": "Oleh"
+  },
+  "categories": {
+    "balance": "Keseimbangan",
+    "communication": "Komunikasi",
+    "empowerment": "Pemberdayaan",
+    "performance": "Pertunjukan",
+    "presence": "Kehadiran",
+    "purpose": "Tujuan",
+    "uncategorized": "Tidak dikategorikan"
+  },
+  "focus_areas": {
+    "appreciation": "Apresiasi",
+    "authenticity": "Keaslian",
+    "centeredness": "Keterpusatan",
+    "collaboration": "Kolaborasi",
+    "conflict_management": "Manajemen Konflik",
+    "delegation": "Delegasi",
+    "emotional_intelligence": "Kecerdasan Emosional",
+    "emotional_regulation": "Pengaturan Emosi",
+    "feedback": "Masukan",
+    "goal_setting": "Penetapan Tujuan",
+    "growth_mindset": "Pola Pikir Berkembang",
+    "mindfulness": "Kesadaran penuh",
+    "motivation": "Motivasi",
+    "problem_solving": "Penyelesaian Masalah",
+    "resilience": "Ketangguhan",
+    "time_management": "Manajemen Waktu",
+    "values": "Nilai-nilai",
+    "vision": "Penglihatan"
+  }
+}

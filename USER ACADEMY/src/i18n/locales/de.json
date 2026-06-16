@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "Durchsuchen",
+    "bookmarked": "Als Lesezeichen gespeichert",
+    "recently_viewed": "Zuletzt angesehen",
+    "search": "Inhalte durchsuchen...",
+    "newest": "Neueste",
+    "no_results": "Keine Inhalte gefunden.",
+    "load_more": "Mehr laden",
+    "back": "Zurück zur Akademie",
+    "loading": "Inhalt wird geladen...",
+    "featured": "EMPFOHLEN",
+    "reset": "Alles zurücksetzen",
+    "error_load": "Der Inhalt konnte nicht geladen werden. Bitte versuchen Sie es später erneut.",
+    "something_wrong": "Etwas ist schiefgelaufen.",
+    "category": "Kategorie",
+    "focus_areas": "Schwerpunkte"
+  },
+  "content": {
+    "type": "Inhaltstyp",
+    "video": "Video",
+    "audio": "Audio",
+    "reading": "Lektüre",
+    "exercise": "Übung",
+    "image": "Bild",
+    "by": "Von"
+  },
+  "categories": {
+    "balance": "Gleichgewicht",
+    "communication": "Kommunikation",
+    "empowerment": "Ermächtigung",
+    "performance": "Leistung",
+    "presence": "Gegenwart",
+    "purpose": "Zweck",
+    "uncategorized": "Nicht kategorisiert"
+  },
+  "focus_areas": {
+    "appreciation": "Anerkennung",
+    "authenticity": "Authentizität",
+    "centeredness": "Zentriertheit",
+    "collaboration": "Zusammenarbeit",
+    "conflict_management": "Konfliktmanagement",
+    "delegation": "Delegation",
+    "emotional_intelligence": "Emotionale Intelligenz",
+    "emotional_regulation": "Emotionsregulation",
+    "feedback": "Rückmeldung",
+    "goal_setting": "Zielsetzung",
+    "growth_mindset": "Wachstumsdenken",
+    "mindfulness": "Achtsamkeit",
+    "motivation": "Motivation",
+    "problem_solving": "Problemlösung",
+    "resilience": "Widerstandsfähigkeit",
+    "time_management": "Zeitmanagement",
+    "values": "Werte",
+    "vision": "Vision"
+  }
+}

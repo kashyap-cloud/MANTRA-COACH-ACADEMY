@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "Mag-browse",
+    "bookmarked": "Na-bookmark",
+    "recently_viewed": "Kamakailang Tiningnan",
+    "search": "Hanapin ang nilalaman...",
+    "newest": "Pinakabago",
+    "no_results": "Walang natagpuang nilalaman.",
+    "load_more": "Magkarga Pa",
+    "back": "Balik sa Akademya",
+    "loading": "Naglo-load ng nilalaman...",
+    "featured": "ITINAMPOK",
+    "reset": "I-reset Lahat",
+    "error_load": "Nabigong mag-load ng nilalaman. Pakisubukang muli mamaya.",
+    "something_wrong": "May nangyaring mali.",
+    "category": "Kategorya",
+    "focus_areas": "Mga Pokus na Lugar"
+  },
+  "content": {
+    "type": "Uri ng Nilalaman",
+    "video": "Bidyo",
+    "audio": "Tunog",
+    "reading": "Pagbasa",
+    "exercise": "Pag-eehersisyo",
+    "image": "Larawan",
+    "by": "Ni"
+  },
+  "categories": {
+    "balance": "Balanse",
+    "communication": "Komunikasyon",
+    "empowerment": "Pagbibigay-kapangyarihan",
+    "performance": "Pagganap",
+    "presence": "Presensya",
+    "purpose": "Layunin",
+    "uncategorized": "Walang Kategorya"
+  },
+  "focus_areas": {
+    "appreciation": "Pagpapahalaga",
+    "authenticity": "Pagiging Tunay",
+    "centeredness": "Pagkasentro",
+    "collaboration": "Kolaborasyon",
+    "conflict_management": "Pamamahala ng Tunggalian",
+    "delegation": "Delegasyon",
+    "emotional_intelligence": "Emosyonal na Katalinuhan",
+    "emotional_regulation": "Regulasyon sa Emosyon",
+    "feedback": "Feedback",
+    "goal_setting": "Pagtatakda ng Layunin",
+    "growth_mindset": "Pag-iisip ng Paglago",
+    "mindfulness": "Pagmumuni-muni",
+    "motivation": "Motibasyon",
+    "problem_solving": "Paglutas ng Problema",
+    "resilience": "Katatagan",
+    "time_management": "Pamamahala ng Oras",
+    "values": "Mga Halaga",
+    "vision": "Pananaw"
+  }
+}

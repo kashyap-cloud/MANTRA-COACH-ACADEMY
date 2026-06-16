@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "Przeglądać",
+    "bookmarked": "Dodano do zakładek",
+    "recently_viewed": "Ostatnio oglądane",
+    "search": "Wyszukaj treść...",
+    "newest": "Najnowsze",
+    "no_results": "Nie znaleziono treści.",
+    "load_more": "Załaduj więcej",
+    "back": "Powrót do Akademii",
+    "loading": "Ładowanie treści...",
+    "featured": "WYRÓŻNIONY",
+    "reset": "Zresetuj wszystko",
+    "error_load": "Nie udało się załadować treści. Spróbuj ponownie później.",
+    "something_wrong": "Coś poszło nie tak.",
+    "category": "Kategoria",
+    "focus_areas": "Obszary zainteresowania"
+  },
+  "content": {
+    "type": "Typ zawartości",
+    "video": "Wideo",
+    "audio": "Audio",
+    "reading": "Czytanie",
+    "exercise": "Ćwiczenia",
+    "image": "Obraz",
+    "by": "Przez"
+  },
+  "categories": {
+    "balance": "Balansować",
+    "communication": "Komunikacja",
+    "empowerment": "Wzmocnienie",
+    "performance": "Wydajność",
+    "presence": "Obecność",
+    "purpose": "Zamiar",
+    "uncategorized": "Bez kategorii"
+  },
+  "focus_areas": {
+    "appreciation": "Uznanie",
+    "authenticity": "Autentyczność",
+    "centeredness": "Centrowanie",
+    "collaboration": "Współpraca",
+    "conflict_management": "Zarządzanie konfliktami",
+    "delegation": "Delegacja",
+    "emotional_intelligence": "Inteligencja emocjonalna",
+    "emotional_regulation": "Regulacja emocjonalna",
+    "feedback": "Informacja zwrotna",
+    "goal_setting": "Wyznaczanie celów",
+    "growth_mindset": "Nastawienie na rozwój",
+    "mindfulness": "Uważność",
+    "motivation": "Motywacja",
+    "problem_solving": "Rozwiązywanie problemów",
+    "resilience": "Odporność",
+    "time_management": "Zarządzanie czasem",
+    "values": "Wartości",
+    "vision": "Wizja"
+  }
+}

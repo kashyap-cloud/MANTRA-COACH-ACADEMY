@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "ব্রাউজ করুন",
+    "bookmarked": "বুকমার্ক করা হয়েছে",
+    "recently_viewed": "সম্প্রতি দেখা",
+    "search": "কন্টেন্ট অনুসন্ধান করুন...",
+    "newest": "নতুনতম",
+    "no_results": "কোন কন্টেন্ট পাওয়া যায়নি।",
+    "load_more": "আরও লোড করুন",
+    "back": "একাডেমিতে ফিরে যান",
+    "loading": "কন্টেন্ট লোড হচ্ছে...",
+    "featured": "বৈশিষ্ট্যযুক্ত",
+    "reset": "সব রিসেট করুন",
+    "error_load": "কন্টেন্ট লোড করা যায়নি। অনুগ্রহ করে পরে আবার চেষ্টা করুন।",
+    "something_wrong": "কিছু সমস্যা হয়েছে।",
+    "category": "বিভাগ",
+    "focus_areas": "ফোকাস এরিয়া"
+  },
+  "content": {
+    "type": "কন্টেন্টের ধরণ",
+    "video": "ভিডিও",
+    "audio": "অডিও",
+    "reading": "পড়া",
+    "exercise": "ব্যায়াম",
+    "image": "ভাবমূর্তি",
+    "by": "দ্বারা"
+  },
+  "categories": {
+    "balance": "ভারসাম্য",
+    "communication": "যোগাযোগ",
+    "empowerment": "ক্ষমতায়ন",
+    "performance": "কর্মক্ষমতা",
+    "presence": "উপস্থিতি",
+    "purpose": "উদ্দেশ্য",
+    "uncategorized": "শ্রেণীবদ্ধ নয়"
+  },
+  "focus_areas": {
+    "appreciation": "প্রশংসা",
+    "authenticity": "সত্যতা",
+    "centeredness": "কেন্দ্রিকতা",
+    "collaboration": "সহযোগিতা",
+    "conflict_management": "দ্বন্দ্ব ব্যবস্থাপনা",
+    "delegation": "প্রতিনিধিদল",
+    "emotional_intelligence": "আবেগগত বুদ্ধিমত্তা",
+    "emotional_regulation": "আবেগ নিয়ন্ত্রণ",
+    "feedback": "প্রতিক্রিয়া",
+    "goal_setting": "লক্ষ্য নির্ধারণ",
+    "growth_mindset": "বৃদ্ধির মানসিকতা",
+    "mindfulness": "মননশীলতা",
+    "motivation": "প্রেরণা",
+    "problem_solving": "সমস্যা সমাধান",
+    "resilience": "স্থিতিস্থাপকতা",
+    "time_management": "সময় ব্যবস্থাপনা",
+    "values": "মূল্যবোধ",
+    "vision": "দৃষ্টি"
+  }
+}

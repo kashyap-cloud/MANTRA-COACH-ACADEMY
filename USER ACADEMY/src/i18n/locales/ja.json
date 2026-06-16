@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "ブラウズ",
+    "bookmarked": "ブックマーク済み",
+    "recently_viewed": "最近閲覧した項目",
+    "search": "コンテンツを検索...",
+    "newest": "最新",
+    "no_results": "コンテンツが見つかりません。",
+    "load_more": "もっと読み込む",
+    "back": "アカデミーに戻る",
+    "loading": "コンテンツを読み込んでいます...",
+    "featured": "特集",
+    "reset": "すべてリセット",
+    "error_load": "コンテンツの読み込みに失敗しました。しばらくしてからもう一度お試しください。",
+    "something_wrong": "問題が発生しました。",
+    "category": "カテゴリ",
+    "focus_areas": "重点分野"
+  },
+  "content": {
+    "type": "コンテンツタイプ",
+    "video": "ビデオ",
+    "audio": "オーディオ",
+    "reading": "読む",
+    "exercise": "エクササイズ",
+    "image": "画像",
+    "by": "による"
+  },
+  "categories": {
+    "balance": "バランス",
+    "communication": "コミュニケーション",
+    "empowerment": "エンパワーメント",
+    "performance": "パフォーマンス",
+    "presence": "面前",
+    "purpose": "目的",
+    "uncategorized": "未分類"
+  },
+  "focus_areas": {
+    "appreciation": "感謝",
+    "authenticity": "本物",
+    "centeredness": "中心性",
+    "collaboration": "コラボレーション",
+    "conflict_management": "紛争管理",
+    "delegation": "委任",
+    "emotional_intelligence": "感情的知性",
+    "emotional_regulation": "感情のコントロール",
+    "feedback": "フィードバック",
+    "goal_setting": "目標設定",
+    "growth_mindset": "成長マインドセット",
+    "mindfulness": "マインドフルネス",
+    "motivation": "モチベーション",
+    "problem_solving": "問題解決",
+    "resilience": "回復力",
+    "time_management": "時間管理",
+    "values": "価値観",
+    "vision": "ビジョン"
+  }
+}

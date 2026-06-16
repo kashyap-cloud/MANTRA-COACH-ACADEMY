@@ -1,0 +1,57 @@
+{
+  "common": {
+    "browse": "Gözat",
+    "bookmarked": "Yer imlerine eklendi",
+    "recently_viewed": "Son Görüntülenenler",
+    "search": "Arama içeriği...",
+    "newest": "En Yeni",
+    "no_results": "İçerik bulunamadı.",
+    "load_more": "Daha Fazla Yükle",
+    "back": "Akademiye geri dön",
+    "loading": "İçerik yükleniyor...",
+    "featured": "ÖNE ÇIKANLAR",
+    "reset": "Tümünü Sıfırla",
+    "error_load": "İçerik yüklenemedi. Lütfen daha sonra tekrar deneyin.",
+    "something_wrong": "Bir şeyler ters gitti.",
+    "category": "Kategori",
+    "focus_areas": "Odak Alanları"
+  },
+  "content": {
+    "type": "İçerik Türü",
+    "video": "Video",
+    "audio": "Ses",
+    "reading": "Okuma",
+    "exercise": "Egzersiz yapmak",
+    "image": "Görüntü",
+    "by": "İle"
+  },
+  "categories": {
+    "balance": "Denge",
+    "communication": "İletişim",
+    "empowerment": "Güçlendirme",
+    "performance": "Performans",
+    "presence": "Mevcudiyet",
+    "purpose": "Amaç",
+    "uncategorized": "Kategorilendirilmemiş"
+  },
+  "focus_areas": {
+    "appreciation": "Takdir",
+    "authenticity": "Orijinallik",
+    "centeredness": "Merkezlilik",
+    "collaboration": "İşbirliği",
+    "conflict_management": "Çatışma Yönetimi",
+    "delegation": "Delegasyon",
+    "emotional_intelligence": "Duygusal Zeka",
+    "emotional_regulation": "Duygusal Düzenleme",
+    "feedback": "Geri bildirim",
+    "goal_setting": "Hedef Belirleme",
+    "growth_mindset": "Gelişim Odaklı Zihniyet",
+    "mindfulness": "Farkındalık",
+    "motivation": "Motivasyon",
+    "problem_solving": "Problem Çözme",
+    "resilience": "Dayanıklılık",
+    "time_management": "Zaman Yönetimi",
+    "values": "Değerler",
+    "vision": "Görüş"
+  }
+}
